@@ -1,14 +1,15 @@
 # Deploying
 
-The site is published by GitHub Pages from the `gh-pages` branch of
-[afiq-aswadi/bft-pmc](https://github.com/afiq-aswadi/bft-pmc), at
-<https://afiq-aswadi.github.io/bft-pmc/>. This folder is a git repository on
-that branch, so an update is a rebuild, a commit and a push:
+The site is published by GitHub Pages from the `main` branch of
+[bft-pmc/bft-pmc.github.io](https://github.com/bft-pmc/bft-pmc.github.io), at
+<https://bft-pmc.github.io/>. The research code remains in
+[afiq-aswadi/bft-pmc](https://github.com/afiq-aswadi/bft-pmc).
+An update is a rebuild, a commit and a push:
 
 ```bash
 python3 build_pmc.py && python3 build_site.py --no-figures
 git add -A && git commit -m "Describe the change"
-git push origin gh-pages
+git push origin main
 ```
 
 ## Links
@@ -29,17 +30,16 @@ originals live only in the authors' workspace.
 ## Turning Pages on
 
 Once, by a repository admin: **Settings → Pages → Build and deployment**, set
-Source to "Deploy from a branch", branch `gh-pages`, folder `/ (root)`, and
+Source to "Deploy from a branch", branch `main`, folder `/ (root)`, and
 save. Or, with admin rights:
 
 ```bash
-gh api -X POST repos/afiq-aswadi/bft-pmc/pages -f 'source[branch]=gh-pages' -f 'source[path]=/'
+gh api -X POST repos/bft-pmc/bft-pmc.github.io/pages -f 'source[branch]=main' -f 'source[path]=/'
 ```
 
 ## Notes
 
-- **Size.** 29 MB, mostly `figures/` (25 MB). A default clone of bft-pmc
-  downloads this branch too, and each full rebuild rewrites every WebP, so
+- **Size.** 29 MB, mostly `figures/` (25 MB). Each full rebuild rewrites every WebP, so
   rebuild figures only when they change: `build_site.py --no-figures`
   refreshes the data alone.
 - **`.nojekyll`** makes Pages serve the files as they are.

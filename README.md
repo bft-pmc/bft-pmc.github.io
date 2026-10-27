@@ -74,9 +74,11 @@ were not edited as part of the webpage copy revision.
 
 ## Deploying
 
-The site is published from the `gh-pages` branch of
-[afiq-aswadi/bft-pmc](https://github.com/afiq-aswadi/bft-pmc); see
-[DEPLOY.md](DEPLOY.md).
+The site is published at <https://bft-pmc.github.io/> from the `main` branch of
+[bft-pmc/bft-pmc.github.io](https://github.com/bft-pmc/bft-pmc.github.io).
+The research code remains in
+[afiq-aswadi/bft-pmc](https://github.com/afiq-aswadi/bft-pmc).
+See [DEPLOY.md](DEPLOY.md).
 
 ## Rebuilding
 
