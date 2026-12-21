@@ -11,8 +11,8 @@ against.
 
 The build scripts read from local checkouts of the code repository
 (`../pfn-memorising-generalising`) and the paper sources (`../icl2latex`), which
-sit beside this folder. The page itself links only to published copies: the
-paper on OpenReview, and the supplement and run records in
+sit beside this folder. The [PMC Explorer](https://bft-pmc.github.io/) is the
+interactive supplement. It links to the paper on OpenReview and the run records in
 [afiq-aswadi/bft-pmc](https://github.com/afiq-aswadi/bft-pmc).
 
 ## Viewing it
