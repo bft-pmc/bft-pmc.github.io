@@ -15,11 +15,10 @@ git push origin main
 ## Links
 
 The page is plain static files with relative links, so it works at any
-sub-path with no configuration. Everything it links to outside itself is
-online:
+sub-path with no configuration. The [PMC Explorer](https://bft-pmc.github.io/) is the
+interactive supplement. The site links to these external resources.
 
 - **Paper**: the OpenReview page, <https://openreview.net/forum?id=qZ5gMk6Gpd>.
-- **Supplement**: `icl2_supplementary.pdf` on the code repository's `main`.
 - **Run settings**: each configuration's `run_record.json`, from the copies in
   the code repository's `paper_data/camera_ready/pmc_diagnostics/`
   (`RECORDS_URL` in `build_pmc.py`).
